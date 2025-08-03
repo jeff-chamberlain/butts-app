@@ -1,0 +1,27 @@
+{
+  "name": "butts-app",
+  "version": "1.0.0",
+  "description": "A discord app about butts",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "dist/run.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc --watch & nodemon dist/run.js",
+    "build": "tsc --build --clean && tsc --build",
+    "start": "npm run build && node dist/run.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@tsconfig/node24": "^24.0.1",
+    "eslint": "^9.32.0",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.38.0"
+  }
+}
